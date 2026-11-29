@@ -1,6 +1,6 @@
 cask "pawformance" do
-  version "1.6.0"
-  sha256 "02112f04308ade185b839ed17ac432b4a2e7b6fb8689d4391f329dbe0d416198"
+  version "1.7.0"
+  sha256 "8ae11fc408635b59e4e69cd1a21e15666ac8ab70e62b3854d2a951848b8fd4b3"
 
   url "https://github.com/dudo50/pawformance/releases/download/v#{version}/Pawformance.dmg"
   name "Pawformance"
