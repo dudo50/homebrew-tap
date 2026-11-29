@@ -3,7 +3,9 @@
 Homebrew casks by [@dudo50](https://github.com/dudo50).
 
 ```bash
-brew install --cask dudo50/tap/pawformance
+brew tap dudo50/tap
+brew trust dudo50/tap        # Homebrew 7+ asks you to trust third-party taps once
+brew install --cask pawformance
 ```
 
 | Cask | Description |
