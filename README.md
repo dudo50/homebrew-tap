@@ -10,4 +10,4 @@ brew install --cask pawformance
 
 | Cask | Description |
 | --- | --- |
-| [pawformance](https://github.com/dudo50/pawformance) | 🐾 A menu bar pet that runs as fast as your Mac's CPU |
+| [pawformance](https://github.com/dudo50/pawformance) | 🐾 A menu bar pet that runs as fast as your Mac's CPU. Completely free and open source. |
