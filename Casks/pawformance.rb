@@ -19,5 +19,4 @@ cask "pawformance" do
   uninstall quit: "io.github.dudo50.pawformance"
 
   zap trash: "~/Library/Preferences/io.github.dudo50.pawformance.plist"
-
 end
