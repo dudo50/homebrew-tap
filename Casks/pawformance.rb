@@ -1,6 +1,6 @@
 cask "pawformance" do
-  version "1.8.0"
-  sha256 "c176340f016bc1393ca900e831cbfc87bfe99482083d2c04c0ec43114d06966c"
+  version "1.8.1"
+  sha256 "cfb3ce9e5fe294c42711221e8b720bb090b844e4cb7d70a71972e2e8a7223513"
 
   url "https://github.com/dudo50/pawformance/releases/download/v#{version}/Pawformance.dmg"
   name "Pawformance"
@@ -20,8 +20,4 @@ cask "pawformance" do
 
   zap trash: "~/Library/Preferences/io.github.dudo50.pawformance.plist"
 
-  caveats <<~EOS
-    Pawformance is not notarized yet. If macOS blocks the first launch, open
-    System Settings → Privacy & Security and click "Open Anyway".
-  EOS
 end
