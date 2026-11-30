@@ -1,6 +1,6 @@
 cask "pawformance" do
-  version "1.8.1"
-  sha256 "cfb3ce9e5fe294c42711221e8b720bb090b844e4cb7d70a71972e2e8a7223513"
+  version "1.9.0"
+  sha256 "047fefaaffb939e646c318d9ec1f8d068d6f9eb27bfb1da1b51d1d12638dbad0"
 
   url "https://github.com/dudo50/pawformance/releases/download/v#{version}/Pawformance.dmg"
   name "Pawformance"
@@ -12,6 +12,7 @@ cask "pawformance" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :ventura
 
   app "Pawformance.app"
